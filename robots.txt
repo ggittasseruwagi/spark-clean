@@ -1,0 +1,7 @@
+# Spark Clean — robots.txt
+# TODO: replace sparkclean.co.za below with your real live domain once deployed
+
+User-agent: *
+Allow: /
+
+Sitemap: https://sparkclean.co.za/sitemap.xml
